@@ -1,70 +1,150 @@
-<!DOCTYPE html>
-<html lang="pl">
+<!doctype html>
+<html lang="pl" data-slop-level="4">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gayming Technology Network. Studio gier, jedna tajemnicza gra typu hunter i nadmiar gradientów.">
+  <meta name="theme-color" content="#030712">
+  <title>Gayming Technology Network | Vibe Overdrive</title>
+  <link rel="icon" href="assets/gtn-pride.png" type="image/png">
+  <link rel="stylesheet" href="assets/slopstrap/slopstrap.css">
+  <link rel="stylesheet" href="assets/gtn.css">
+  <script src="assets/slopstrap/slopstrap.js" defer></script>
+  <script src="assets/gtn.js" defer></script>
+</head>
+<body class="slop-body slop-grid-bg" id="top">
+  <a class="skip-link" href="#main">Przejdź do treści</a>
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gayming Technology Network</title>
-    <link rel="stylesheet" href="https://cdn.puffercat.xyz/c/debil-css/pro.css">
-    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/GTN-Main/GTN-branding/refs/heads/main/GTN-logo-pride.png">
-    <script src="https://cdn.puffercat.xyz/c/windows-update/gospodarz.js"></script>
-    <style>
-      * {
-        box-sizing: border-box;
-      }
+  <div class="slop-orb-layer" aria-hidden="true">
+    <div class="slop-orb slop-orb-purple"></div>
+    <div class="slop-orb slop-orb-cyan"></div>
+    <div class="slop-orb slop-orb-pink"></div>
+    <div class="slop-orb slop-orb-emerald"></div>
+  </div>
 
-      body {
-        margin: 0;
-        padding: 0;
-        background-color: #121212;
-      }
-
-      main {
-        flex-direction: column;
-        height: 100dvh;
-      }
-
-      .kafel {
-        border: 5px solid #575757;
-        margin: 10px;
-        border-radius: 10px;
-        padding: 5px;
-      }
-
-      iframe {
-        flex: 1;
-      }
-
-      img {
-        flex: 1;
-        width: 50%;
-        max-width: 50dvh;
-      }
-    </style>
-  </head>
-
-  <body>
-    <main class="wyswietlacz-elastyczny">
-      <div class="wyswietlacz-elastyczny">
-        <div class="czcionka-nie-ma-szeryfa czcionka-niemale kolor-biale kafel" style="min-height: 50dvh; align-items: stretch;">
-          Gayming Technology Network is a new, groundbreaking game development studio that keeps up with trends and gamer
-          needs. The studio's productions will have high standard very good for average gamers. A hunter-type game,
-          after
-          its official release, will rank among the most played games due to its uniqueness and advanced mechanics,
-          which
-          remain a mystery to everyone (even the creator). There is no other project as grand as this one, destined to
-          be
-          loved by millions, or even billions, of people.
+  <div class="slop-content-layer">
+    <header class="slop-navbar">
+      <nav class="slop-container slop-navbar-inner gtn-nav" aria-label="Nawigacja główna">
+        <a class="slop-brand" href="#top" aria-label="GTN, początek strony">
+          <span class="slop-brand-mark"><img src="assets/gtn-pride.png" width="32" height="32" alt=""></span>
+          GTN
+        </a>
+        <div class="gtn-nav-links">
+          <a href="#studio">Studio</a>
+          <a href="#film">Film</a>
         </div>
-        <img class="kafel" src="https://raw.githubusercontent.com/GTN-Main/GTN-branding/refs/heads/main/GTN-logo-pride.png"
-          alt="GTN logo">
-      </div>
-      <iframe src="https://www.youtube-nocookie.com/embed/UgPdGWyvk1c" title="YouTube video player"
-        frameborder="0" class="kafel"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="no-referrer" allowfullscreen>
-      </iframe>
-    </main>
-  </body>
+        <button class="slop-btn slop-btn-ghost slop-btn-sm vibe-toggle" type="button" aria-pressed="true" hidden>
+          <span class="slop-dot slop-dot-green" aria-hidden="true"></span>
+          Overdrive
+        </button>
+      </nav>
+    </header>
 
+    <main id="main">
+      <section class="slop-container slop-section gtn-hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="slop-pill slop-pill-shimmer">
+            <span class="slop-dot slop-dot-purple" aria-hidden="true"></span>
+            ✨ Studio gier w trybie Overdrive
+          </div>
+          <h1 class="slop-h1" id="hero-title">
+            <span class="slop-text-gradient">Gayming</span>
+            <span>Technology</span>
+            <span class="slop-underline slop-underline-rainbow slop-underline-animated">Network</span>
+          </h1>
+          <p class="slop-lead">
+            Robimy grę typu hunter. Mechaniki są tak tajne, że nawet twórca czeka na przecieki.
+          </p>
+          <div class="slop-row hero-actions">
+            <a class="slop-btn slop-btn-primary slop-btn-lg" href="#film"><span aria-hidden="true">▶</span> Zobacz film</a>
+            <a class="slop-btn slop-btn-rainbow slop-btn-lg" href="#studio"><span aria-hidden="true">⚡</span> Poznaj studio</a>
+          </div>
+        </div>
+
+        <div class="slop-card slop-card-beam hero-visual">
+          <span class="slop-status hero-status">
+            <span class="slop-dot slop-dot-green" aria-hidden="true"></span>
+            Vibe w normie
+          </span>
+          <div class="logo-stage">
+            <div class="logo-orbits" aria-hidden="true"></div>
+            <img class="hero-logo" src="assets/gtn-pride.png" width="660" height="660" alt="Tęczowe logo GTN">
+          </div>
+          <div class="slop-card-nested slop-border-l-rainbow hero-meter">
+            <div class="slop-row-between">
+              <span>Budżet na gradienty</span>
+              <strong class="slop-text-gradient-animated">200%</strong>
+            </div>
+            <div class="meter-track" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slop-container slop-section-sm" id="studio" aria-labelledby="studio-title">
+        <div class="section-heading">
+          <h2 class="slop-h2" id="studio-title">Studio o <em class="slop-serif-emphasis slop-text-gradient-hot">absurdalnym</em> potencjale</h2>
+          <p class="slop-lead">Robimy gry dla ludzi, którzy chcą po prostu dobrze się bawić. Prezentacja dla inwestorów napisała się sama.</p>
+        </div>
+
+        <div class="slop-bento">
+          <article class="slop-card slop-border-l-purple slop-bento-7">
+            <div class="slop-icon-box" aria-hidden="true">🎮</div>
+            <h3 class="slop-h3">Projekt hunter</h3>
+            <p class="slop-muted">Celujemy w grę, do której chce się wracać. Jak działa polowanie? Tę część trzymamy pod kluczem.</p>
+            <details class="slop-card-nested slop-border-l-cyan">
+              <summary>Odtajnij mechaniki</summary>
+              <p class="slop-muted">Akta odtajnione. W środku karteczka z napisem „zapytaj twórcę”.</p>
+            </details>
+          </article>
+
+          <article class="slop-card slop-card-beam slop-bento-5">
+            <div class="slop-icon-box slop-icon-cyan" aria-hidden="true">📈</div>
+            <h3 class="slop-h3">Prognozy z sufitu</h3>
+            <p class="slop-muted">Miliony graczy? Miliardy? Zależy, jak mocno oddalimy oś wykresu.</p>
+            <div class="slop-alert slop-border-l-emerald">
+              <span class="slop-dot slop-dot-green" aria-hidden="true"></span>
+              <strong>Wykres nadal idzie w górę</strong>
+            </div>
+          </article>
+
+          <div class="slop-card slop-stat-card slop-border-l-pink slop-bento-4">
+            <div class="slop-stat-value" data-slop-count="1">1</div>
+            <div class="slop-stat-label">Gra typu hunter w planach</div>
+          </div>
+          <div class="slop-card slop-stat-card slop-border-l-amber slop-bento-4">
+            <div class="slop-stat-value" data-slop-count="0">0</div>
+            <div class="slop-stat-label">Odtajnionych mechanik</div>
+          </div>
+          <div class="slop-card slop-stat-card slop-border-l-rainbow slop-bento-4">
+            <div class="slop-stat-value" data-slop-count="200%">200%</div>
+            <div class="slop-stat-label">Wykorzystanego budżetu na vibe</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slop-container slop-section" id="film" aria-labelledby="film-title">
+        <div class="slop-card slop-card-beam film-panel">
+          <div class="slop-row-between film-heading">
+            <h2 class="slop-h2" id="film-title">GTN <em class="slop-serif-emphasis slop-text-gradient">na ekranie</em></h2>
+            <a href="https://www.youtube.com/watch?v=UgPdGWyvk1c">Otwórz na YouTube</a>
+          </div>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/UgPdGWyvk1c"
+            title="Film GTN na YouTube"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="gtn-footer">
+      <div class="slop-container slop-row-between">
+        <a class="slop-brand" href="#top">🏳️‍🌈 Gayming Technology Network</a>
+        <a href="https://slopstrap.mikelacher.com/">Napędzane przez Slopstrap 4.2.0</a>
+      </div>
+    </footer>
+  </div>
+</body>
 </html>
